@@ -106,10 +106,10 @@ Measured inference time: **14.57 ms per sample***
 
 ```bash
 pip install -r requirements.txt
-jupyter notebook
+jupyter notebook resume_screening.ipynb
 ```
 
-- The ranking step needs a CV in PDF form. Set `pdf_path` in the notebook to your own CV.
+- The ranking step needs a CV in PDF form. Set `pdf_path` in the notebook to your own CV (the original CV isn't included, for privacy).
 - BERT fine-tuning is much faster on a GPU.
 
 ## Future improvements
