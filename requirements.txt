@@ -1,0 +1,11 @@
+pandas
+numpy
+nltk
+PyPDF2
+scikit-learn
+gensim
+torch
+transformers
+onnx
+onnxruntime
+jupyter

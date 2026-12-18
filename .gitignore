@@ -1,0 +1,7 @@
+__pycache__/
+.ipynb_checkpoints/
+.DS_Store
+*.onnx
+cleaned_resumes.csv
+# personal CV / letters
+*.pdf
